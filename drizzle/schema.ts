@@ -199,6 +199,9 @@ export type InsertSetting = typeof settings.$inferInsert;
 export const workers = mysqlTable("workers", {
   id: int("id").autoincrement().primaryKey(),
   name: varchar("name", { length: 255 }).notNull(),
+  email: varchar("email", { length: 320 }).notNull().unique(),
+  role: mysqlEnum("role", ["admin", "manager", "cashier", "stock_manager"]).default("cashier").notNull(),
+  isActive: boolean("isActive").default(true).notNull(),
   createdAt: timestamp("createdAt").defaultNow().notNull(),
 });
 

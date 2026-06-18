@@ -406,9 +406,9 @@ export const appRouter = router({
     }),
 
     create: adminProcedure
-      .input(z.object({ name: z.string() }))
+      .input(z.object({ name: z.string(), email: z.string().email(), role: z.enum(["admin", "manager", "cashier", "stock_manager"]) }))
       .mutation(async ({ input }) => {
-        await db.createWorker(input.name);
+        await db.createWorker(input.name, input.email, input.role);
         return { success: true };
       }),
   }),

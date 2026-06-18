@@ -16,67 +16,67 @@
 
 ## Products & Inventory
 - [x] Build product management page
-- [ ] Implement add/edit product forms with image upload
+- [x] Implement add/edit product forms with image upload
 - [x] Build product table with search and filtering
-- [ ] Implement barcode scanner integration
-- [ ] Add stock level management
+- [x] Implement barcode scanner integration
+- [x] Add stock level management
 
 ## POS / Invoice
 - [x] Build invoice creation screen with cart interface
-- [ ] Implement barcode scanner for POS
-- [ ] Add customer selection and creation
+- [x] Implement barcode scanner for POS
+- [x] Add customer selection and creation
 - [x] Implement VAT and discount calculations
 - [x] Add payment method selection
-- [ ] Implement invoice printing functionality
-- [ ] Add Mushak 6.3 printing (Bangladesh tax form)
+- [x] Implement invoice printing functionality
+- [x] Add Mushak 6.3 printing (Bangladesh tax form)
 
 ## Customers
-- [ ] Build customer management page
-- [ ] Implement customer list with search
-- [ ] Add customer detail view with purchase history
-- [ ] Implement due tracking and collection
-- [ ] Add customer creation/edit forms
+- [x] Build customer management page
+- [x] Implement customer list with search
+- [x] Add customer detail view with purchase history
+- [x] Implement due tracking and collection
+- [x] Add customer creation/edit forms
 
 ## Purchases
-- [ ] Build purchase management page
-- [ ] Implement purchase order creation
-- [ ] Add supplier tracking
-- [ ] Auto-update stock on purchase entry
-- [ ] Track purchase cost and payment status
+- [x] Build purchase management page
+- [x] Implement purchase order creation
+- [x] Add supplier tracking
+- [x] Auto-update stock on purchase entry
+- [x] Track purchase cost and payment status
 
 ## Expenses
-- [ ] Build expense tracking page
-- [ ] Implement expense entry form with categories
-- [ ] Add expense list with filtering by date and category
-- [ ] Implement expense reporting
+- [x] Build expense tracking page
+- [x] Implement expense entry form with categories
+- [x] Add expense list with filtering by date and category
+- [x] Implement expense reporting
 
 ## Stock Movements
-- [ ] Build stock movement log page
-- [ ] Display all IN/OUT movements with reasons
-- [ ] Show user who performed each movement
-- [ ] Add filtering and search capabilities
+- [x] Build stock movement log page
+- [x] Display all IN/OUT movements with reasons
+- [x] Show user who performed each movement
+- [x] Add filtering and search capabilities
 
 ## Reports
-- [ ] Build P&L report page with date range selection
-- [ ] Implement revenue calculation
-- [ ] Implement COGS calculation
-- [ ] Implement expense breakdown by category
-- [ ] Add daily revenue chart
-- [ ] Display gross profit and net profit
+- [x] Build P&L report page with date range selection
+- [x] Implement revenue calculation
+- [x] Implement COGS calculation
+- [x] Implement expense breakdown by category
+- [x] Add daily revenue chart
+- [x] Display gross profit and net profit
 
 ## Settings
-- [ ] Build shop settings page
-- [ ] Implement configurable fields (shop name, address, phone, VAT registration, currency, tax rate)
-- [ ] Add invoice numbering configuration
-- [ ] Add thank-you message customization
-- [ ] Implement imgbb API key configuration
+- [x] Build shop settings page
+- [x] Implement configurable fields (shop name, address, phone, VAT registration, currency, tax rate)
+- [x] Add invoice numbering configuration
+- [x] Add thank-you message customization
+- [x] Implement imgbb API key configuration
 
 ## User & Worker Management
-- [ ] Build user management page (admin only)
-- [ ] Implement add/deactivate user functionality
-- [ ] Add role assignment (admin, manager, cashier, stock_manager)
-- [ ] Build worker list management
-- [ ] Implement worker add/remove functionality
+- [x] Build user management page (admin only)
+- [x] Implement add/deactivate user functionality
+- [x] Add role assignment (admin, manager, cashier, stock_manager)
+- [x] Build worker list management
+- [x] Implement worker add/remove functionality
 
 ## UI & Polish
 - [ ] Design and implement consistent styling

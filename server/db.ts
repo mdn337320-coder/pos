@@ -351,10 +351,10 @@ export async function getWorkers() {
   return await db.select().from(workers).orderBy(desc(workers.createdAt));
 }
 
-export async function createWorker(name: string) {
+export async function createWorker(name: string, email: string, role: "admin" | "manager" | "cashier" | "stock_manager") {
   const db = await getDb();
   if (!db) throw new Error("Database not available");
-  await db.insert(workers).values({ name });
+  await db.insert(workers).values({ name, email, role, isActive: true });
 }
 
 // ========== DASHBOARD STATS ==========
