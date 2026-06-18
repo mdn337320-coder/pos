@@ -21,15 +21,23 @@ import {
 } from "@/components/ui/sidebar";
 import { getLoginUrl } from "@/const";
 import { useIsMobile } from "@/hooks/useMobile";
-import { LayoutDashboard, LogOut, PanelLeft, Users } from "lucide-react";
+import { LayoutDashboard, LogOut, PanelLeft, Users, ShoppingCart, Package, Users2, TrendingUp, BarChart3, Settings, ArrowRightLeft, DollarSign } from "lucide-react";
 import { CSSProperties, useEffect, useRef, useState } from "react";
 import { useLocation } from "wouter";
 import { DashboardLayoutSkeleton } from './DashboardLayoutSkeleton';
 import { Button } from "./ui/button";
 
 const menuItems = [
-  { icon: LayoutDashboard, label: "Page 1", path: "/" },
-  { icon: Users, label: "Page 2", path: "/some-path" },
+  { icon: LayoutDashboard, label: "Dashboard", path: "/" },
+  { icon: ShoppingCart, label: "Invoice/POS", path: "/invoice" },
+  { icon: Package, label: "Products", path: "/products" },
+  { icon: Users2, label: "Customers", path: "/customers" },
+  { icon: TrendingUp, label: "Purchases", path: "/purchases" },
+  { icon: DollarSign, label: "Expenses", path: "/expenses" },
+  { icon: ArrowRightLeft, label: "Stock Movements", path: "/stock-movements" },
+  { icon: BarChart3, label: "Reports", path: "/reports" },
+  { icon: Settings, label: "Settings", path: "/settings" },
+  { icon: Users, label: "Users", path: "/users" },
 ];
 
 const SIDEBAR_WIDTH_KEY = "sidebar-width";
