@@ -4,32 +4,81 @@ import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
-import Home from "./pages/Home";
+import DashboardLayout from "./components/DashboardLayout";
+import Dashboard from "./pages/Dashboard";
+import Products from "./pages/Products";
+import Invoice from "./pages/Invoice";
+import Customers from "./pages/Customers";
+import Purchases from "./pages/Purchases";
+import Expenses from "./pages/Expenses";
+import StockMovements from "./pages/StockMovements";
+import Reports from "./pages/Reports";
+import Settings from "./pages/Settings";
+import Users from "./pages/Users";
 
 function Router() {
-  // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
-      <Route path={"/"} component={Home} />
+      <Route path={"/"}>
+        <DashboardLayout>
+          <Dashboard />
+        </DashboardLayout>
+      </Route>
+      <Route path={"/products"}>
+        <DashboardLayout>
+          <Products />
+        </DashboardLayout>
+      </Route>
+      <Route path={"/invoice"}>
+        <DashboardLayout>
+          <Invoice />
+        </DashboardLayout>
+      </Route>
+      <Route path={"/customers"}>
+        <DashboardLayout>
+          <Customers />
+        </DashboardLayout>
+      </Route>
+      <Route path={"/purchases"}>
+        <DashboardLayout>
+          <Purchases />
+        </DashboardLayout>
+      </Route>
+      <Route path={"/expenses"}>
+        <DashboardLayout>
+          <Expenses />
+        </DashboardLayout>
+      </Route>
+      <Route path={"/stock-movements"}>
+        <DashboardLayout>
+          <StockMovements />
+        </DashboardLayout>
+      </Route>
+      <Route path={"/reports"}>
+        <DashboardLayout>
+          <Reports />
+        </DashboardLayout>
+      </Route>
+      <Route path={"/settings"}>
+        <DashboardLayout>
+          <Settings />
+        </DashboardLayout>
+      </Route>
+      <Route path={"/users"}>
+        <DashboardLayout>
+          <Users />
+        </DashboardLayout>
+      </Route>
       <Route path={"/404"} component={NotFound} />
-      {/* Final fallback route */}
       <Route component={NotFound} />
     </Switch>
   );
 }
 
-// NOTE: About Theme
-// - First choose a default theme according to your design style (dark or light bg), than change color palette in index.css
-//   to keep consistent foreground/background color across components
-// - If you want to make theme switchable, pass `switchable` ThemeProvider and use `useTheme` hook
-
 function App() {
   return (
     <ErrorBoundary>
-      <ThemeProvider
-        defaultTheme="light"
-        // switchable
-      >
+      <ThemeProvider defaultTheme="light">
         <TooltipProvider>
           <Toaster />
           <Router />
