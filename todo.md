@@ -78,6 +78,14 @@
 - [x] Build worker list management
 - [x] Implement worker add/remove functionality
 
+## Database & Production
+- [ ] Verify database connection is active and working
+- [ ] Test role-based access control enforcement
+- [x] Add top 10 Bangladeshi banks to invoice payment method
+- [x] Remove Manus branding and logos from UI
+- [ ] Push project to GitHub
+- [ ] Verify GitHub deployment
+
 ## UI & Polish
 - [ ] Design and implement consistent styling
 - [ ] Add responsive design for mobile

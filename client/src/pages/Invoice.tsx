@@ -331,12 +331,27 @@ export default function Invoice() {
                   onChange={(e) => setPaymentMethod(e.target.value)}
                   className="w-full border rounded-lg px-3 py-2 mt-1 text-sm"
                 >
-                  <option>Cash</option>
-                  <option>Card</option>
-                  <option>bKash</option>
-                  <option>Nagad</option>
-                  <option>Rocket</option>
-                  <option>Bank Transfer</option>
+                  <optgroup label="Mobile Payment">
+                    <option>bKash</option>
+                    <option>Nagad</option>
+                    <option>Rocket</option>
+                  </optgroup>
+                  <optgroup label="Cash & Card">
+                    <option>Cash</option>
+                    <option>Card</option>
+                  </optgroup>
+                  <optgroup label="Top 10 Bangladeshi Banks">
+                    <option>Dhaka Bank</option>
+                    <option>Dutch-Bangla Bank</option>
+                    <option>Eastern Bank Limited</option>
+                    <option>Islami Bank Bangladesh</option>
+                    <option>Jamuna Bank</option>
+                    <option>Mercantile Bank</option>
+                    <option>Mutual Trust Bank</option>
+                    <option>Prime Bank</option>
+                    <option>Southeast Bank</option>
+                    <option>Standard Chartered Bank</option>
+                  </optgroup>
                 </select>
               </div>
 
